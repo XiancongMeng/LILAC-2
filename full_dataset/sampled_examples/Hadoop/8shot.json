@@ -1,0 +1,8 @@
+{"query": "Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "Task succeeded with attempt attempt_1445087491445_0002_m_000011_0", "answer": "Task succeeded with attempt {variables}"}
+{"query": "mapreduce.cluster.local.dir for child: /tmp/hadoop-msrabi/nm-local-dir/usercache/msrabi/appcache/application_1445062781478_0011", "answer": "mapreduce.cluster.local.dir for child: {variables}"}
+{"query": "Received completed container container_1445087491445_0002_02_000004", "answer": "Received completed container {variables}"}
+{"query": "Added attempt_1445144423722_0020_m_000001_1 to list of failed maps", "answer": "Added {variables} to list of failed maps"}
+{"query": "Number of reduces for job job_1445062781478_0020 = 1", "answer": "Number of reduces for job {variables} = {variables}"}
+{"query": "attempt_1445087491445_0005_r_000000_0: Got 1 new map-outputs", "answer": "{variables}: Got {variables} new map-outputs"}
+{"query": "Task 'attempt_1445144423722_0020_m_000009_1000' done.", "answer": "Task {variables} done."}

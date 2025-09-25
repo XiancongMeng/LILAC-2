@@ -1,0 +1,11 @@
+,0,1
+Dataset,Linux,Average
+parse_time,176.76,176.76
+identified_templates,327.0,327.0
+ground_templates,338.0,338.0
+GA,0.966,0.966
+PA,0.897,0.897
+FGA,0.938,0.938
+PTA,0.688,0.688
+RTA,0.666,0.666
+FTA,0.677,0.677

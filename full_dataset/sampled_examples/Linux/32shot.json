@@ -1,0 +1,32 @@
+{"query": "Setting network parameters: succeeded", "answer": "Setting network parameters: succeeded"}
+{"query": "md: md driver 0.90.0 MAX_MD_DEVS=256, MD_SB_DISKS=27", "answer": "md: md driver {variables} MAX_MD_DEVS={variables}, MD_SB_DISKS={variables}"}
+{"query": "parport0: irq 7 detected", "answer": "parport0: irq {variables} detected"}
+{"query": "ACPI: ACPI tables contain no PCI IRQ routing entries", "answer": "ACPI: ACPI tables contain no PCI IRQ routing entries"}
+{"query": "Console: colour VGA+ 80x25", "answer": "Console: colour {variables}"}
+{"query": "privoxy startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Connecting at fd 6", "answer": "Connecting at fd {variables}"}
+{"query": "RAMDISK: Compressed image found at block 0", "answer": "RAMDISK: Compressed image found at block {variables}"}
+{"query": "notify question section contains no SOA", "answer": "notify question section contains no SOA"}
+{"query": "Calibrating delay loop... 1441.79 BogoMIPS", "answer": "Calibrating delay loop... {variables} BogoMIPS"}
+{"query": "connection from 212.65.68.82 () at Sat Jul 16 08:14:07 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "EXT3-fs: write access will be enabled during recovery.", "answer": "EXT3-fs: write access will be enabled during recovery."}
+{"query": "sdpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "tty2: invalid character 0x1b in login name", "answer": "tty2: invalid character {variables} in login name"}
+{"query": "You can enable it with acpi=force", "answer": "You can enable it with {variables}"}
+{"query": "Using tsc for high-res timesource", "answer": "Using tsc for high-res timesource"}
+{"query": "input: ImPS/2 Logitech Wheel Mouse on isa0060/serio1", "answer": "input: {variables} on {variables}"}
+{"query": "Mounting other filesystems: succeeded", "answer": "Mounting other filesystems: succeeded"}
+{"query": "session opened for user root by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "connection from 61.199.220.226 (ark.dbstream.co.jp) at Sat Aug 13 11:45:26 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "FDC 0 is a National Semiconductor PC87306", "answer": "FDC {variables} is a National Semiconductor {variables}"}
+{"query": "listening on IPv4 interface eth0:21, 63.126.79.120#53", "answer": "listening on IPv4 interface {variables}, {variables}"}
+{"query": "Using cfq io scheduler", "answer": "Using {variables} io scheduler"}
+{"query": "Starting hpoj: succeeded", "answer": "Starting hpoj: succeeded"}
+{"query": "Started working: 30 available services", "answer": "Started working: {variables} available services"}
+{"query": "CPU: L2 cache: 256K", "answer": "CPU: L2 cache: {variables}"}
+{"query": "Home page is http://smartmontools.sourceforge.net/", "answer": "Home page is {variables}"}
+{"query": "CPU 0 irqstacks, hard=02345000 soft=02344000", "answer": "CPU {variables} irqstacks, hard={variables} soft={variables}"}
+{"query": "Device: /dev/hda, is SMART capable. Adding to \"monitor\" list.", "answer": "Device: {variables}, is SMART capable. Adding to \"monitor\" list."}
+{"query": "Couldn't authenticate user", "answer": "Couldn't authenticate user"}
+{"query": "input: AT Translated Set 2 keyboard on isa0060/serio0", "answer": "input: {variables} on {variables}"}
+{"query": "agpgart: AGP aperture is 64M @ 0xf4000000", "answer": "agpgart: AGP aperture is {variables} @ {variables}"}

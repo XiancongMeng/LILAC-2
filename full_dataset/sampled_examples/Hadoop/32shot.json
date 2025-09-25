@@ -1,0 +1,32 @@
+{"query": "Result of canCommit for attempt_1445175094696_0002_r_000000_0:true", "answer": "Result of canCommit for {variables}"}
+{"query": "Event Writer setup for JobId: job_1445062781478_0020, File: hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445062781478_0020/job_1445062781478_0020_1.jhist", "answer": "Event Writer setup for JobId: {variables}, File: {variables}"}
+{"query": "Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "Scheduling a redundant attempt for task task_1445062781478_0020_m_000000", "answer": "Scheduling a redundant attempt for task {variables}"}
+{"query": "Spilling map output", "answer": "Spilling map output"}
+{"query": "MININT-FNANLI5.fareast.corp.microsoft.com:13562 freed by fetcher#3 in 742ms", "answer": "{variables} freed by fetcher#{variables} in {variables}"}
+{"query": "Processing split: hdfs://msra-sa-41:9000/wordcount2.txt:805306368+134217728", "answer": "Processing split: {variables}+{variables}"}
+{"query": "Done acknowledgement from attempt_1445062781478_0016_m_000000_0", "answer": "Done acknowledgement from {variables}"}
+{"query": "Deleting staging directory hdfs://msra-sa-41:9000 /tmp/hadoop-yarn/staging/msrabi/.staging/job_1445062781478_0020", "answer": "Deleting staging directory {variables} {variables}"}
+{"query": "assigned 1 of 1 to MSRA-SA-41.fareast.corp.microsoft.com:13562 to fetcher#1", "answer": "assigned {variables} of {variables} to {variables} to fetcher#{variables}"}
+{"query": "for url=13562/mapOutput?job=job_1445144423722_0020&reduce=0&map=attempt_1445144423722_0020_m_000003_0 sent hash and received reply", "answer": "for url={variables} sent hash and received reply"}
+{"query": "RMCommunicator notified that shouldUnregistered is: true", "answer": "RMCommunicator notified that shouldUnregistered is: {variables}"}
+{"query": "Commit-pending state update from attempt_1445062781478_0018_r_000000_1000", "answer": "Commit-pending state update from {variables}"}
+{"query": "In stop, writing event MAP_ATTEMPT_FAILED", "answer": "In stop, writing event {variables}"}
+{"query": "Putting shuffle token in serviceData", "answer": "Putting shuffle token in serviceData"}
+{"query": "Input size for job job_1445175094696_0002 = 1313861632. Number of splits = 10", "answer": "Input size for job {variables} = {variables}. Number of splits = {variables}"}
+{"query": "Adding protocol org.apache.hadoop.mapreduce.v2.api.MRClientProtocolPB to the server", "answer": "Adding protocol {variables} to the server"}
+{"query": "Retrying connect to server: msra-sa-41:8030. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)", "answer": "Retrying connect to server: {variables}. Already tried {variables} time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries={variables}, sleepTime={variables} MILLISECONDS)"}
+{"query": "getResources() for application_1445175094696_0002: ask=5 release= 0 newContainers=0 finishedContainers=0 resourcelimit=<memory:4096, vCores:-23> knownNMs=4", "answer": "getResources() for {variables}: ask={variables} release= {variables} newContainers={variables} finishedContainers={variables} resourcelimit=<memory:{variables}, vCores:{variables} knownNMs={variables}"}
+{"query": "Web app /mapreduce started at 19907", "answer": "Web app {variables} started at {variables}"}
+{"query": "Merging 4 intermediate segments out of a total of 13", "answer": "Merging {variables} intermediate segments out of a total of {variables}"}
+{"query": "bufstart = 0; bufvoid = 104857600", "answer": "bufstart = {variables}; bufvoid = {variables}"}
+{"query": "session.id is deprecated. Instead, use dfs.metrics.session-id", "answer": "{variables} is deprecated. Instead, use {variables}"}
+{"query": "Could not obtain BP-1347369012-10.190.173.170-1444972147527:blk_1073741828_1004 from any node: java.io.IOException: No live nodes contain block BP-1347369012-10.190.173.170-1444972147527:blk_1073741828_1004 after checking nodes = [172.22.149.145:50010, 10.190.173.170:50010], ignoredNodes = null No live nodes contain current block Block locations: 172.22.149.145:50010 10.190.173.170:50010 Dead nodes: 10.190.173.170:50010 172.22.149.145:50010. Will get new block locations from namenode and retry...", "answer": "Could not obtain {variables} from any node: {variables} No live nodes contain block {variables} after checking nodes = {variables}, ignoredNodes = {variables} No live nodes contain current block Block locations: {variables} Dead nodes: {variables}. Will get new block locations from namenode and retry..."}
+{"query": "Could not delete hdfs://msra-sa-41:9000/pageout/out1/_temporary/1/_temporary/attempt_1445062781478_0016_m_000004_1", "answer": "Could not delete {variables}"}
+{"query": "adding path spec: /mapreduce/*", "answer": "adding path spec: {variables}"}
+{"query": "loaded properties from hadoop-metrics2.properties", "answer": "loaded properties from {variables}"}
+{"query": "Successfully connected to /10.190.173.170:50010 for BP-1347369012-10.190.173.170-1444972147527:blk_1073742829_2025", "answer": "Successfully connected to {variables} for {variables}"}
+{"query": "Number of reduces for job job_1445062781478_0018 = 1", "answer": "Number of reduces for job {variables} = {variables}"}
+{"query": "queue: default", "answer": "queue: {variables}"}
+{"query": "Before Scheduling: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:7 AssignedReds:1 CompletedMaps:8 CompletedReds:0 ContAlloc:14 ContRel:0 HostLocal:12 RackLocal:1", "answer": "Before Scheduling: PendingReds:{variables} ScheduledMaps:{variables} ScheduledReds:{variables} AssignedMaps:{variables} AssignedReds:{variables} CompletedMaps:{variables} CompletedReds:{variables} ContAlloc:{variables} ContRel:{variables} HostLocal:{variables} RackLocal:{variables}"}
+{"query": "Connecting to ResourceManager at MSRA-SA-41/10.190.173.170:8030", "answer": "Connecting to ResourceManager at {variables}"}

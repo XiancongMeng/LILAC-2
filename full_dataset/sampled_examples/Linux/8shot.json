@@ -1,0 +1,8 @@
+{"query": "FDC 0 is a National Semiconductor PC87306", "answer": "FDC {variables} is a National Semiconductor {variables}"}
+{"query": "rsyncd version 2.6.2 starting, listening on port 873", "answer": "rsyncd version {variables} starting, listening on port {variables}"}
+{"query": "agpgart: Detected an Intel i810 E Chipset.", "answer": "agpgart: Detected an {variables} Chipset."}
+{"query": "sm-client startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "Bluetooth: Core ver 2.4", "answer": "Bluetooth: {variables} ver {variables}"}
+{"query": "Bluetooth: RFCOMM socket layer initialized", "answer": "Bluetooth: RFCOMM socket layer initialized"}
+{"query": "Detected 731.221 MHz processor.", "answer": "Detected {variables} MHz processor."}
+{"query": "serio: i8042 AUX port at 0x60,0x64 irq 12", "answer": "serio: i8042 AUX port at {variables},{variables} irq {variables}"}

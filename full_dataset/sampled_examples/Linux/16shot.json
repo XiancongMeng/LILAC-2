@@ -1,0 +1,16 @@
+{"query": "usbcore: registered new driver hiddev", "answer": "usbcore: registered new driver {variables}"}
+{"query": "connection from 61.218.67.60 (mail.net-star.com.tw) at Mon Jun 13 02:01:27 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "rpc.statd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ICH: IDE controller at PCI slot 0000:00:1f.1", "answer": "ICH: IDE controller at PCI slot {variables}"}
+{"query": "SCSI subsystem initialized", "answer": "SCSI subsystem initialized"}
+{"query": "Intel machine check architecture supported.", "answer": "Intel machine check architecture supported."}
+{"query": "sdpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "bad username [ ]", "answer": "bad username [{variables}]"}
+{"query": "Calibrating delay loop... 1441.79 BogoMIPS", "answer": "Calibrating delay loop... {variables} BogoMIPS"}
+{"query": "Enabling unmasked SIMD FPU exception support... done.", "answer": "Enabling unmasked SIMD FPU exception support... done."}
+{"query": "audit(1118297138.4294965368:0): initialized", "answer": "audit({variables}): initialized"}
+{"query": "Freeing unused kernel memory: 144k freed", "answer": "Freeing unused kernel memory: {variables} freed"}
+{"query": "imps2: Auto-detected intellimouse PS/2", "answer": "imps2: Auto-detected intellimouse PS/2"}
+{"query": "hda: max request size: 128KiB", "answer": "hda: max request size: {variables}"}
+{"query": "ide0 at 0x1f0-0x1f7,0x3f6 on irq 14", "answer": "ide0 at {variables} on irq {variables}"}
+{"query": "checking if image is initramfs...it isn't (no cpio magic); looks like an initrd", "answer": "checking if image is initramfs...it isn't (no cpio magic); looks like an initrd"}

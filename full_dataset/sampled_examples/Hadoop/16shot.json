@@ -1,0 +1,16 @@
+{"query": "Received completed container container_1445087491445_0002_02_000003", "answer": "Received completed container {variables}"}
+{"query": "Failed to connect to /10.190.173.170:50010 for block, add to deadNodes and continue. java.net.NoRouteToHostException: No route to host: no further information", "answer": "Failed to connect to {variables} for block, add to deadNodes and continue. java.net.NoRouteToHostException: No route to host: no further information"}
+{"query": "Slow ReadProcessor read fields took 48957ms (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [172.22.149.145:50010, 10.86.169.121:50010]", "answer": "Slow ReadProcessor read fields took {variables} (threshold={variables}); ack: seqno: {variables} status: {variables} status: {variables} downstreamAckTimeNanos: {variables}, targets: [{variables}, {variables}]"}
+{"query": "Stopping IPC Server Responder", "answer": "Stopping IPC Server Responder"}
+{"query": "Task cleanup failed for attempt attempt_1445144423722_0020_m_000002_0", "answer": "Task cleanup failed for attempt {variables}"}
+{"query": "Recalculating schedule, headroom=<memory:6144, vCores:-14>", "answer": "Recalculating schedule, headroom=<memory:{variables}, vCores:{variables}"}
+{"query": "assigned 1 of 1 to MININT-FNANLI5.fareast.corp.microsoft.com:13562 to fetcher#2", "answer": "assigned {variables} of {variables} to {variables} to fetcher#{variables}"}
+{"query": "Read completed tasks from history 9", "answer": "Read completed tasks from history {variables}"}
+{"query": "Task 'attempt_1445087491445_0002_m_000012_1' done.", "answer": "Task {variables} done."}
+{"query": "finalMerge called with 0 in-memory map-outputs and 13 on-disk map-outputs", "answer": "finalMerge called with {variables} in-memory map-outputs and {variables} on-disk map-outputs"}
+{"query": "The job-conf file on the remote FS is /tmp/hadoop-yarn/staging/msrabi/.staging/job_1445175094696_0005/job.xml", "answer": "The job-conf file on the remote FS is {variables}"}
+{"query": "Runnning cleanup for the task", "answer": "Runnning cleanup for the task"}
+{"query": "attempt_1445062781478_0011_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events", "answer": "{variables} Thread started: EventFetcher for fetching Map Completion Events"}
+{"query": "Instantiated MRClientService at MSRA-SA-39.fareast.corp.microsoft.com/172.22.149.145:61645", "answer": "Instantiated MRClientService at {variables}"}
+{"query": "JVM with ID: jvm_1445087491445_0005_m_000027 given task: attempt_1445087491445_0005_m_000008_2", "answer": "JVM with ID: {variables} given task: {variables}"}
+{"query": "soft limit at 83886080", "answer": "soft limit at {variables}"}

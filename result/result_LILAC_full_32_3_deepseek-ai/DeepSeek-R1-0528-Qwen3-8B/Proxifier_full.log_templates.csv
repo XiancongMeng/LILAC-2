@@ -1,0 +1,51 @@
+EventId,EventTemplate
+E1,"proxy.cse.cuhk.edu.hk:<*> close, <*> bytes sent, <*> bytes received, lifetime <*> sec"
+E2,"proxy.cse.cuhk.edu.hk:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*> sec"
+E3,proxy.cse.cuhk.edu.hk:<*> open through proxy proxy.cse.cuhk.edu.hk:<*> HTTPS
+E4,"<*> close, <*> bytes sent, <*> bytes received, lifetime <*>"
+E5,"proxy.cse.cuhk.edu.hk:<*> close, <*> bytes (<*> KB) sent, <*> bytes (<*> KB) received, lifetime <*> sec"
+E6,"proxy.cse.cuhk.edu.hk:<*> close, <*> bytes sent, <*> bytes (<*> KB) received, lifetime <*> sec"
+E7,"proxy.cse.cuhk.edu.hk:<*> close, <*> bytes sent, <*> bytes (<*> KB) received, lifetime <*>"
+E8,proxy.cse.cuhk.edu.hk:<*>
+E9,<*> open through proxy <*> HTTPS
+E10,<*> open through proxy <*> SOCKS5
+E11,<*> error : A connection request was canceled before the completion.
+E12,tcpconn4.tencent.com:<*> error : Could not connect through proxy proxy.cse.cuhk.edu.hk:<*> - Proxy closed the connection unexpectedly.
+E13,"<*> close, <*> bytes sent, <*> bytes (<*> KB) received, lifetime <*>"
+E14,"<*> close, <*> bytes (<*>) sent, <*> bytes (<*>) received, lifetime <*>"
+E15,"long.weixin.qq.com:<*> error : Could not connect through proxy proxy.cse.cuhk.edu.hk:<*> - Proxy server cannot establish a connection with the target, status code <*>"
+E16,"qqmail.tencent.com:<*> error : Could not connect through proxy proxy.cse.cuhk.edu.hk:<*> - Proxy server cannot establish a connection with the target, status code <*>"
+E17,"cidian.youdao.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E18,"<*> error : Could not connect through proxy proxy.cse.cuhk.edu.hk:<*> - Proxy server cannot establish a connection with the target, status code <*>"
+E19,"get.sogou.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*> sec"
+E20,<*> error : Could not connect through proxy <*> - Proxy closed the connection unexpectedly.
+E21,"www.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E22,"get.sogou.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E23,"sclick.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E24,"c.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E25,"dj1.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E26,"www.googletagservices.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E27,"cm.g.doubleclick.net:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E28,"xueshu.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E29,"nsclick.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E30,"lcr.open.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E31,"sestat.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E32,"eclick.baidu.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E33,"clients6.google.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E34,"www.google.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E35,"clients4.google.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*>"
+E36,"z13.cnzz.com:<*> close, <*> bytes (<*> KB) sent, <*> bytes received, lifetime <*> sec"
+E37,imageplus.baidu.com:<*>
+E38,"<*> close, <*> bytes (<*>) sent, <*> bytes received, lifetime <*>"
+E39,"cncdn.miaopai.com:<*> close, <*> bytes sent, <*> bytes (<*> MB) received, lifetime <*>"
+E40,f.us.sinaimg.cn:<*>
+E41,"us.sinaimg.cn:<*> close, <*> bytes sent, <*> bytes (<*> MB) received, lifetime <*>"
+E42,<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - Could not resolve proxy.cse.cuhk.edu.hk error <*>
+E43,bolt.dropbox.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E44,<*>.client-channel.google.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E45,mtalk.google.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E46,qa.sockets.stackexchange.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E47,www.google.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E48,client-cf.dropbox.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E49,client-lb.dropbox.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>
+E50,play.google.com:<*> error : Could not connect to proxy proxy.cse.cuhk.edu.hk:<*> - connection attempt failed with error <*>

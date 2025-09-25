@@ -1,0 +1,64 @@
+{"query": "BIOS-e820: 00000000ffb00000 - 0000000100000000 (reserved)", "answer": "BIOS-e820: {variables} - {variables} (reserved)"}
+{"query": "mapped 4G/4G trampoline to ffff3000.", "answer": "mapped {variables} trampoline to {variables}."}
+{"query": "uhci_hcd 0000:00:1f.2: irq 11, io base 0000ff80", "answer": "uhci_hcd {variables}: irq {variables}, io base {variables}"}
+{"query": "Enabling fast FPU save and restore... done.", "answer": "Enabling fast FPU save and restore... done."}
+{"query": "input: AT Translated Set 2 keyboard on isa0060/serio0", "answer": "input: {variables} on {variables}"}
+{"query": "Using tsc for high-res timesource", "answer": "Using tsc for high-res timesource"}
+{"query": "PCI: Using configuration type 1", "answer": "PCI: Using configuration type {variables}"}
+{"query": "CPU 0 irqstacks, hard=02345000 soft=02344000", "answer": "CPU {variables} irqstacks, hard={variables} soft={variables}"}
+{"query": "Checking 'hlt' instruction... OK.", "answer": "Checking {variables} instruction... OK."}
+{"query": "cupsd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "parport0: PC-style at 0x378 (0x778) [PCSPP,TRISTATE,EPP]", "answer": "parport0: PC-style at {variables} ({variables}) [{variables}]"}
+{"query": "uhci_hcd 0000:00:1f.2: new USB bus registered, assigned bus number 1", "answer": "uhci_hcd {variables}: new USB bus registered, assigned bus number {variables}"}
+{"query": "Security Scaffold v1.0.0 initialized", "answer": "Security Scaffold {variables} initialized"}
+{"query": "gpm startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "configure: keyword \"authenticate\" unknown, line ignored", "answer": "configure: keyword {variables} unknown, line ignored"}
+{"query": "apmd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "PCI: Using IRQ router PIIX/ICH [8086/2410] at 0000:00:1f.0", "answer": "PCI: Using IRQ router PIIX/ICH [{variables}] at {variables}"}
+{"query": "VFS: Mounted root (ext2 filesystem).", "answer": "VFS: Mounted root (ext2 filesystem)."}
+{"query": "SELinux: Starting in permissive mode", "answer": "SELinux: Starting in permissive mode"}
+{"query": "session closed for user root", "answer": "session closed for user {variables}"}
+{"query": "anacron startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ACPI: Interpreter disabled.", "answer": "ACPI: Interpreter disabled."}
+{"query": "Failure registering capabilities with the kernel", "answer": "Failure registering capabilities with the kernel"}
+{"query": "Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort", "answer": "Authentication failed from {variables} ({variables}): Software caused connection abort"}
+{"query": "FAILED LOGIN 2 FROM (null) FOR , Authentication failure", "answer": "FAILED LOGIN {variables} FROM ({variables}) FOR , Authentication failure"}
+{"query": "You can enable it with acpi=force", "answer": "You can enable it with {variables}"}
+{"query": "ALERT exited abnormally with [1]", "answer": "ALERT exited abnormally with {variables}"}
+{"query": "BIOS-provided physical RAM map:", "answer": "BIOS-provided physical RAM map:"}
+{"query": "Real Time Clock Driver v1.12", "answer": "Real Time Clock Driver {variables}"}
+{"query": "Memory: 125312k/129720k available (1540k kernel code, 3860k reserved, 599k data, 144k init, 0k highmem)", "answer": "Memory: {variables} available ({variables} kernel code, {variables} reserved, {variables} data, {variables} init, {variables} highmem)"}
+{"query": "PCI: Invalid ACPI-PCI IRQ routing table", "answer": "PCI: Invalid ACPI-PCI IRQ routing table"}
+{"query": "httpd startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "hda: max request size: 128KiB", "answer": "hda: max request size: {variables}"}
+{"query": "Charge: * * * (-1% unknown)", "answer": "Charge: * * * ({variables} unknown)"}
+{"query": "mice: PS/2 mouse device common for all mice", "answer": "mice: {variables} mouse device common for all mice"}
+{"query": "klogd 1.4.1, log source = /proc/kmsg started.", "answer": "klogd {variables}, log source = {variables} started."}
+{"query": "ICH: IDE controller at PCI slot 0000:00:1f.1", "answer": "ICH: IDE controller at PCI slot {variables}"}
+{"query": "Service telnet failed to start and is deactivated.", "answer": "Service telnet failed to start and is deactivated."}
+{"query": "Version 3.0.2 (APM BIOS 1.2, Linux driver 1.16ac)", "answer": "Version {variables} (APM BIOS {variables}, Linux driver {variables})"}
+{"query": "EXT3 FS on hda1, internal journal", "answer": "EXT3 FS on {variables}, internal journal"}
+{"query": "cdrom: open failed.", "answer": "cdrom: open failed."}
+{"query": "SELinux: Unregistering netfilter hooks", "answer": "SELinux: Unregistering netfilter hooks"}
+{"query": "audit: initializing netlink socket (disabled)", "answer": "audit: initializing netlink socket (disabled)"}
+{"query": "notify question section contains no SOA", "answer": "notify question section contains no SOA"}
+{"query": "bad username [ ]", "answer": "bad username [{variables}]"}
+{"query": "ip_tables: (C) 2000-2002 Netfilter core team", "answer": "ip_tables: (C) {variables} Netfilter core team"}
+{"query": "session opened for user cyrus by (uid=0)", "answer": "session opened for user {variables} by {variables}"}
+{"query": "Uniform Multi-Platform E-IDE driver Revision: 7.00alpha2", "answer": "Uniform Multi-Platform E-IDE driver Revision: {variables}"}
+{"query": "connection from 61.218.67.60 (mail.net-star.com.tw) at Mon Jun 13 02:01:28 2005", "answer": "connection from {variables} ({variables}) at {variables}"}
+{"query": "bind failed (Address already in use (errno = 98)). service = telnet", "answer": "bind failed (Address already in use (errno = {variables})). service = {variables}"}
+{"query": "No such internal service: services/stream - DISABLING", "answer": "No such internal service: {variables} - DISABLING"}
+{"query": "Bluetooth: RFCOMM socket layer initialized", "answer": "Bluetooth: RFCOMM socket layer initialized"}
+{"query": "Using cfq io scheduler", "answer": "Using {variables} io scheduler"}
+{"query": "Bluetooth: HCI device and connection manager initialized", "answer": "Bluetooth: HCI device and connection manager initialized"}
+{"query": "126MB LOWMEM available.", "answer": "{variables} LOWMEM available."}
+{"query": "authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.82.197.48 user=root", "answer": "authentication failure; logname={variables} uid={variables} euid={variables} tty={variables} ruser={variables} rhost={variables} user={variables}"}
+{"query": "messagebus startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ttloop: read: Connection reset by peer", "answer": "ttloop: read: Connection reset by peer"}
+{"query": "sm-client startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ide0: BM-DMA at 0xffa0-0xffa7, BIOS settings: hda:DMA, hdb:pio", "answer": "ide0: BM-DMA at {variables}, BIOS settings: hda:{variables}, hdb:{variables}"}
+{"query": "DMA zone: 4096 pages, LIFO batch:1", "answer": "DMA zone: {variables} pages, LIFO batch:{variables}"}
+{"query": "check pass; user unknown", "answer": "check pass; user {variables}"}
+{"query": "crond startup succeeded", "answer": "{variables} startup succeeded"}
+{"query": "ide1: BM-DMA at 0xffa8-0xffaf, BIOS settings: hdc:DMA, hdd:pio", "answer": "ide1: BM-DMA at {variables}, BIOS settings: hdc:{variables}, hdd:{variables}"}

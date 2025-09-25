@@ -1,0 +1,64 @@
+{"query": "finalMerge called with 0 in-memory map-outputs and 10 on-disk map-outputs", "answer": "finalMerge called with {variables} in-memory map-outputs and {variables} on-disk map-outputs"}
+{"query": "kvstart = 26214396; length = 6553600", "answer": "kvstart = {variables}; length = {variables}"}
+{"query": "Stopping ReduceTask metrics system...", "answer": "Stopping {variables} metrics system..."}
+{"query": "mapResourceRequest:<memory:1024, vCores:1>", "answer": "mapResourceRequest:<memory:{variables}, vCores:{variables}"}
+{"query": "Waiting for application to be successfully unregistered.", "answer": "Waiting for application to be successfully unregistered."}
+{"query": "Stopping server on 32070", "answer": "Stopping server on {variables}"}
+{"query": "Scheduled snapshot period at 10 second(s).", "answer": "Scheduled snapshot period at {variables} second(s)."}
+{"query": "The job-jar file on the remote FS is hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0002/job.jar", "answer": "The job-jar file on the remote FS is {variables}"}
+{"query": "for url=13562/mapOutput?job=job_1445062781478_0011&reduce=0&map=attempt_1445062781478_0011_m_000005_0 sent hash and received reply", "answer": "for url={variables} sent hash and received reply"}
+{"query": "Setting job diagnostics to", "answer": "Setting job diagnostics to"}
+{"query": "Commit go/no-go request from attempt_1445175094696_0002_r_000000_0", "answer": "Commit go/no-go request from {variables}"}
+{"query": "Adding #0 tokens and #1 secret keys for NM use for launching container", "answer": "Adding {variables} tokens and {variables} secret keys for NM use for launching container"}
+{"query": "Calling stop for all the services", "answer": "Calling stop for all the services"}
+{"query": "Processing the event EventType: CONTAINER_REMOTE_LAUNCH for container container_1445062781478_0017_01_000008 taskAttempt attempt_1445062781478_0017_m_000006_0", "answer": "Processing the event EventType: {variables} for container {variables} taskAttempt {variables}"}
+{"query": "Slow ReadProcessor read fields took 65020ms (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [10.86.169.121:50010, 10.190.173.170:50010]", "answer": "Slow ReadProcessor read fields took {variables} (threshold={variables}); ack: seqno: {variables} status: {variables} status: {variables} downstreamAckTimeNanos: {variables}, targets: [{variables}, {variables}]"}
+{"query": "IPC Server Responder: starting", "answer": "IPC Server Responder: starting"}
+{"query": "All maps assigned. Ramping up all remaining reduces:1", "answer": "All maps assigned. Ramping up all remaining reduces:{variables}"}
+{"query": "Received completed container container_1445144423722_0020_02_000017", "answer": "Received completed container {variables}"}
+{"query": "MergerManager: memoryLimit=130652568, maxSingleShuffleLimit=32663142, mergeThreshold=86230696, ioSortFactor=10, memToMemMergeOutputsThreshold=10", "answer": "MergerManager: memoryLimit={variables}, maxSingleShuffleLimit={variables}, mergeThreshold={variables}, ioSortFactor={variables}, memToMemMergeOutputsThreshold={variables}"}
+{"query": "MRAppMaster metrics system started", "answer": "{variables} metrics system started"}
+{"query": "Read 60514396 bytes from map-output for attempt_1445144423722_0020_m_000002_1000", "answer": "Read {variables} bytes from map-output for {variables}"}
+{"query": "Stopping IPC Server listener on 20059", "answer": "Stopping IPC Server listener on {variables}"}
+{"query": "bufstart = 57323122; bufend = 699496; bufvoid = 104857600", "answer": "bufstart = {variables}; bufend = {variables}; bufvoid = {variables}"}
+{"query": "Processing split: hdfs://msra-sa-41:9000/pageinput2.txt:671088640+134217728", "answer": "Processing split: {variables}+{variables}"}
+{"query": "MapTask metrics system started", "answer": "{variables} metrics system started"}
+{"query": "Could not contact RM after 360000 milliseconds.", "answer": "Could not contact RM after {variables} milliseconds."}
+{"query": "Using callQueue class java.util.concurrent.LinkedBlockingQueue", "answer": "Using callQueue class {variables}"}
+{"query": "Exception while unregistering", "answer": "Exception while unregistering"}
+{"query": "Putting shuffle token in serviceData", "answer": "Putting shuffle token in serviceData"}
+{"query": "DFS Read", "answer": "DFS Read"}
+{"query": "attempt_1445175094696_0005_r_000000_0: Got 1 new map-outputs", "answer": "{variables}: Got {variables} new map-outputs"}
+{"query": "task_1445087491445_0005_m_000008 Task Transitioned from NEW to SCHEDULED", "answer": "{variables} Task Transitioned from {variables} to {variables}"}
+{"query": "Upper limit on the thread pool size is 500", "answer": "Upper limit on the thread pool size is {variables}"}
+{"query": "Communication exception: java.net.ConnectException: Call From MSRA-SA-39/172.22.149.145 to minint-fnanli5.fareast.corp.microsoft.com:49594 failed on connection exception: java.net.ConnectException: Connection timed out: no further information; For more details see: http://wiki.apache.org/hadoop/ConnectionRefused", "answer": "Communication exception: java.net.ConnectException: Call From {variables} to {variables} failed on connection exception: java.net.ConnectException: Connection timed out: no further information; For more details see: {variables}"}
+{"query": "Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer", "answer": "Map output collector class = {variables}${variables}"}
+{"query": "Error communicating with RM: Could not contact RM after 360000 milliseconds.", "answer": "Error communicating with RM: Could not contact RM after {variables} milliseconds."}
+{"query": "EventFetcher is interrupted.. Returning", "answer": "EventFetcher is interrupted.. Returning"}
+{"query": "Result of canCommit for attempt_1445144423722_0020_r_000000_1000:true", "answer": "Result of canCommit for {variables}"}
+{"query": "Registered webapp guice modules", "answer": "Registered webapp guice modules"}
+{"query": "Killing taskAttempt:attempt_1445087491445_0005_m_000008_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:55452", "answer": "Killing taskAttempt:{variables} because it is running on unusable node:{variables}"}
+{"query": "Assigned container container_1445087491445_0005_01_000025 to attempt_1445087491445_0005_m_000007_2", "answer": "Assigned container {variables} to {variables}"}
+{"query": "Merging 8 sorted segments", "answer": "Merging {variables} sorted segments"}
+{"query": "2 failures on node MININT-FNANLI5.fareast.corp.microsoft.com", "answer": "{variables} failures on node {variables}"}
+{"query": "mapreduce.cluster.local.dir for child: /tmp/hadoop-msrabi/nm-local-dir/usercache/msrabi/appcache/application_1445144423722_0020", "answer": "mapreduce.cluster.local.dir for child: {variables}"}
+{"query": "Input size for job job_1445062781478_0020 = 1256521728. Number of splits = 10", "answer": "Input size for job {variables} = {variables}. Number of splits = {variables}"}
+{"query": "Address change detected. Old: msra-sa-41/10.190.173.170:9000 New: msra-sa-41:9000", "answer": "Address change detected. Old: {variables} New: {variables}"}
+{"query": "Adding job token for job_1445087491445_0002 to jobTokenSecretManager", "answer": "Adding job token for {variables} to jobTokenSecretManager"}
+{"query": "attempt_1445144423722_0020_m_000003_0: Shuffling to disk since 60515787 is greater than maxSingleShuffleLimit (35232152)", "answer": "{variables}: Shuffling to disk since {variables} is greater than maxSingleShuffleLimit ({variables})"}
+{"query": "Exception running child : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Exception running child : java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "Scheduling a redundant attempt for task task_1445062781478_0016_m_000002", "answer": "Scheduling a redundant attempt for task {variables}"}
+{"query": "In stop, writing event MAP_ATTEMPT_FAILED", "answer": "In stop, writing event {variables}"}
+{"query": "MapCompletionEvents request from attempt_1445087491445_0002_r_000000_0. startIndex 15 maxEvents 10000", "answer": "MapCompletionEvents request from {variables}. startIndex {variables} maxEvents {variables}"}
+{"query": "Task: attempt_1445144423722_0020_m_000001_0 - exited : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost", "answer": "Task: {variables} - exited : java.net.NoRouteToHostException: No Route to Host from {variables} to {variables} failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: {variables}"}
+{"query": "Merging 4 intermediate segments out of a total of 13", "answer": "Merging {variables} intermediate segments out of a total of {variables}"}
+{"query": "Exception in getting events", "answer": "Exception in getting events"}
+{"query": "Progress of TaskAttempt attempt_1445062781478_0020_m_000005_0 is : 0.27813601", "answer": "Progress of TaskAttempt {variables} is : {variables}"}
+{"query": "Instantiated MRClientService at MSRA-SA-41.fareast.corp.microsoft.com/10.190.173.170:47455", "answer": "Instantiated MRClientService at {variables}"}
+{"query": "Releasing unassigned and invalid container Container: [ContainerId: container_1445062781478_0018_01_000012, NodeId: MININT-FNANLI5.fareast.corp.microsoft.com:64642, NodeHttpAddress: MININT-FNANLI5.fareast.corp.microsoft.com:8042, Resource: <memory:1024, vCores:1>, Priority: 20, Token: Token { kind: ContainerToken, service: 10.86.169.121:64642 }, ]. RM may have assignment issues", "answer": "Releasing unassigned and invalid container Container: [ContainerId: {variables}, NodeId: {variables}, NodeHttpAddress: {variables}, Resource: {variables}, Priority: {variables}, Token: {variables}]. RM may have assignment issues"}
+{"query": "Added attempt_1445144423722_0020_m_000001_1 to list of failed maps", "answer": "Added {variables} to list of failed maps"}
+{"query": "MSRA-SA-39.fareast.corp.microsoft.com:13562 freed by fetcher#5 in 4567ms", "answer": "{variables} freed by fetcher#{variables} in {variables}"}
+{"query": "Spilling map output", "answer": "Spilling map output"}
+{"query": "Error Recovery for block BP-1347369012-10.190.173.170-1444972147527:blk_1073742514_1708 in pipeline 10.190.173.170:50010, 10.86.164.9:50010: bad datanode 10.86.164.9:50010", "answer": "Error Recovery for block {variables} in pipeline {variables}, {variables}: bad datanode {variables}"}
+{"query": "Starting flush of map output", "answer": "Starting flush of map output"}
+{"query": "Sleeping for 0ms before retrying again. Got null now.", "answer": "Sleeping for {variables} before retrying again. Got null now."}

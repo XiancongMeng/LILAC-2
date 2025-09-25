@@ -1,0 +1,253 @@
+EventId,EventTemplate
+E1,restart.
+E2,<*> startup succeeded
+E3,"klogd <*>, log source = <*> started."
+E4,Linux version <*> (<*>) (<*>) <*> <*>
+E5,BIOS-provided physical RAM map:
+E6,BIOS-e820: <*> - <*> (usable)
+E7,BIOS-e820: <*> - <*> (reserved)
+E8,<*> LOWMEM available.
+E9,zapping low mappings.
+E10,On node <*> totalpages: <*>
+E11,"DMA zone: <*> pages, LIFO batch:<*>"
+E12,"Normal zone: <*> pages, LIFO batch:<*>"
+E13,"HighMem zone: <*> pages, LIFO batch:<*>"
+E14,DMI <*> present.
+E15,ACPI disabled because your bios is from <*> and too old
+E16,You can enable it with <*>
+E17,Built <*> zonelists
+E18,Kernel command line: <*>
+E19,mapped <*> trampoline to <*>.
+E20,Initializing CPU#<*>
+E21,"CPU <*> irqstacks, hard=<*> soft=<*>"
+E22,PID hash table entries: <*> (order <*>: <*> bytes)
+E23,Detected <*> MHz processor.
+E24,Using tsc for high-res timesource
+E25,Console: colour <*> <*>
+E26,"Memory: <*> available (<*> kernel code, <*> reserved, <*> data, <*> init, <*> highmem)"
+E27,Calibrating delay loop... <*> BogoMIPS
+E28,Security Scaffold <*> initialized
+E29,SELinux: Initializing.
+E30,SELinux: Starting in permissive mode
+E31,"There is already a security framework initialized, register_security failed."
+E32,Failure registering capabilities with the kernel
+E33,selinux_register_security: Registering secondary module <*>
+E34,Capability LSM initialized
+E35,"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)"
+E36,"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)"
+E37,"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)"
+E38,Version <*> Starting
+E39,"CPU: L1 I cache: <*>, L1 D cache: <*>"
+E40,CPU: L2 cache: <*>
+E41,Intel machine check architecture supported.
+E42,CPU: <*> stepping <*>
+E43,Enabling fast FPU save and restore... done.
+E44,Enabling unmasked SIMD FPU exception support... done.
+E45,Checking <*> instruction... OK.
+E46,POSIX conformance testing by <*>
+E47,NET: Registered protocol family <*>
+E48,"PCI: PCI BIOS revision <*> entry at <*>, last bus=<*>"
+E49,PCI: Using configuration type <*>
+E50,ACPI: Subsystem revision <*>
+E51,ACPI: Interpreter disabled.
+E52,Linux Plug and Play Support <*> (c) <*>
+E53,usbcore: registered new driver <*>
+E54,ACPI: ACPI tables contain no PCI IRQ routing entries
+E55,PCI: Invalid ACPI-PCI IRQ routing table
+E56,Initializing <*>: succeeded
+E57,PCI: Probing PCI hardware
+E58,PCI: Probing PCI hardware (<*>)
+E59,Transparent bridge - <*>
+E60,PCI: Using IRQ router PIIX/ICH [<*>] at <*>
+E61,apm: BIOS version <*> Flags <*> (Driver version <*>)
+E62,audit: initializing netlink socket (disabled)
+E63,audit(<*>): initialized
+E64,"Total HugeTLB memory allocated, <*>"
+E65,Starting <*>: succeeded
+E66,VFS: Disk quotas <*>
+E67,"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)"
+E68,SELinux: Registering netfilter hooks
+E69,Initializing Cryptographic API
+E70,pci_hotplug: PCI Hot Plug PCI Core version: <*>
+E71,isapnp: Scanning for <*> cards...
+E72,isapnp: No Plug & Play device found
+E73,Real Time Clock Driver <*>
+E74,Linux agpgart interface v0.<*> (c) Dave Jones
+E75,agpgart: Detected an Intel <*> Chipset.
+E76,agpgart: Maximum main memory to use for agp memory: <*>
+E77,agpgart: detected <*> dedicated video ram.
+E78,HCI daemon ver <*> started
+E79,Setting <*>: succeeded
+E80,agpgart: AGP aperture is <*> @ <*>
+E81,Bringing up <*>: succeeded
+E82,"Serial: <*> driver $Revision: <*> $ <*> ports, IRQ sharing enabled"
+E83,RAMDISK driver initialized: <*> RAM disks of <*> size <*> blocksize
+E84,Uniform Multi-Platform E-IDE driver Revision: <*>
+E85,Mounting <*>: succeeded
+E86,ide: Assuming <*> system bus speed for PIO modes; override with <*>
+E87,ICH: IDE controller at PCI slot <*>
+E88,"Version <*> (APM BIOS <*>, Linux driver <*>)"
+E89,ICH: chipset revision <*>
+E90,"ide0: BM-DMA at <*>, BIOS settings: hda:<*>, hdb:<*>"
+E91,"ide1: BM-DMA at <*>, BIOS settings: hdc:<*>, hdd:<*>"
+E92,Using <*> io scheduler
+E93,Home page is <*>
+E94,"ide0 at <*>-<*>,<*> on irq <*>"
+E95,Opened configuration file <*>
+E96,Configuration file <*> parsed.
+E97,"Device: <*>, opened"
+E98,"ide1 at <*>-<*>,<*> on irq <*>"
+E99,Charge: * * * (<*> unknown)
+E100,"Device: <*>, found in smartd database."
+E101,hda: max request size: <*>
+E102,"Device: <*>, is SMART capable. Adding to ""monitor"" list."
+E103,"hda: <*> sectors (<*> MB) w/<*>KiB Cache, CHS=<*>, UDMA(<*>)"
+E104,Monitoring <*> ATA and <*> SCSI devices
+E105,smartd has fork()ed into background mode. New PID=<*>.
+E106,Uniform CD-ROM driver Revision: <*>
+E107,ide-floppy driver <*>
+E108,mice: <*> mouse device common for all mice
+E109,"serio: i8042 AUX port at <*>,<*> irq <*>"
+E110,input: <*> on <*>
+E111,"serio: i8042 KBD port at <*>,<*> irq <*>"
+E112,"md: md driver <*> MAX_MD_DEVS=<*>, MD_SB_DISKS=<*>"
+E113,"IP: routing cache hash table of <*> buckets, <*>"
+E114,TCP: Hash tables configured (established <*> bind <*>)
+E115,Initializing IPsec netlink socket
+E116,checking if image is initramfs...it isn't (<*>); looks like an <*>
+E117,Freeing initrd memory: <*> freed
+E118,md: Autodetecting RAID arrays.
+E119,md: autorun ...
+E120,RAMDISK: Compressed image found at block <*>
+E121,VFS: Mounted root (ext2 filesystem).
+E122,EXT3-fs: write access will be enabled during recovery.
+E123,kjournald starting. Commit interval <*> seconds
+E124,EXT3-fs: <*>: <*> orphan inodes deleted
+E125,EXT3-fs: recovery complete.
+E126,EXT3-fs: mounted filesystem with <*> data mode.
+E127,Freeing unused kernel memory: <*> freed
+E128,SELinux: Disabled at runtime.
+E129,SELinux: Unregistering netfilter hooks
+E130,Disabled Privacy Extensions on device <*>(<*>)
+E131,IPv6 over IPv4 tunneling driver
+E132,USB Universal Host Controller Interface driver <*>
+E133,PCI: Found IRQ <*> for device <*>
+E134,uhci_hcd <*>: <*>
+E135,"EXT3 FS on <*>, internal journal"
+E136,cdrom: open failed.
+E137,Adding <*> swap on <*>. Priority:<*> extents:<*>
+E138,microcode: CPU0 already at revision <*> (current=<*>)
+E139,microcode: No suitable data for cpu <*>
+E140,parport0: PC-style at <*> (<*>) [<*>]
+E141,parport0: irq <*> detected
+E142,SCSI subsystem initialized
+E143,inserting floppy driver for <*>
+E144,Floppy drive(s): <*> is <*>
+E145,FDC <*> is a National Semiconductor PC87306
+E146,3c59x: Donald Becker and others. www.scyld.com/network/vortex.html
+E147,ip_tables: (C) <*> Netfilter core team
+E148,process <*> is using obsolete setsockopt <*>
+E149,Bluetooth: Core ver <*>
+E150,Bluetooth: HCI device and connection manager initialized
+E151,Bluetooth: HCI socket layer initialized
+E152,Bluetooth: L2CAP ver <*>
+E153,Bluetooth: RFCOMM ver <*>
+E154,Bluetooth: RFCOMM socket layer initialized
+E155,Bluetooth: RFCOMM TTY layer initialized
+E156,succeeded
+E157,No such internal service: <*> - DISABLING
+E158,bind failed (Address already in use (errno = <*>)). service = <*>
+E159,Service telnet failed to start and is deactivated.
+E160,xinetd Version <*> started with <*> loadavg options compiled in.
+E161,Started working: <*> available services
+E162,<*> <*> <*>: loading configuration file '<*>':
+E163,creating device node '/udev/<*>'
+E164,*** info [<*>(<*>)]:
+E165,Started <*> successfully. Entered <*> mode.
+E166,imps2: Auto-detected <*> PS/<*>
+E167,session opened for user <*> by <*>
+E168,session closed for user <*>
+E169,started.
+E170,Starting background readahead:
+E171,Squid Parent: child process <*> started
+E172,starting <*> -u <*> -t <*>
+E173,using <*> CPU
+E174,loading configuration from '<*>'
+E175,"listening on IPv4 interface <*>, <*>"
+E176,NET-SNMP version <*>
+E177,precision = <*> usec
+E178,kernel time sync status <*>
+E179,frequency initialized <*> PPM from <*>
+E180,"configure: keyword <*> unknown, line ignored"
+E181,couldn't add command channel <*>: not found
+E182,running
+E183,"rsyncd version <*> starting, listening on port <*>"
+E184,removing device node '<*>'
+E185,"synchronized to <*>, stratum=<*>"
+E186,kernel time sync disabled <*>
+E187,kernel time sync enabled <*>
+E188,file descriptor of service <*> has been closed
+E189,select reported <*> but no bad file descriptors were found
+E190,ALERT exited abnormally with <*>
+E191,kernel.core_uses_pid = <*>
+E192,check pass; user <*>
+E193,connection from <*> () at <*>
+E194,authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+E195,<*> shutdown succeeded
+E196,connection from <*> (<*>) at <*>
+E197,bad username [<*>]
+E198,Couldn't authenticate <*>
+E199,User unknown timed out after <*> seconds at <*>
+E200,Received SNMP packet(s) from <*>
+E201,Authentication failed from <*> (<*>): Permission denied in replay cache code
+E202,Kerberos authentication failed
+E203,Authentication failed from <*> (<*>): Software caused connection abort
+E204,notify question section contains no SOA
+E205,getpeername (<*>): <*>
+E206,warning: can't get client address: Connection reset by peer
+E207,ttloop: peer died: <*>
+E208,Stopping <*>: succeeded
+E209,Connecting at <*>
+E210,"FAILED LOGIN <*> FROM (<*>) FOR , Authentication failure"
+E211,service(<*>) ignoring max retries; <*> > <*>
+E212,ttloop: read: Connection reset by peer
+E213,<*>: invalid character <*> in login name
+E214,sendmail shutdown failed
+E215,shutting down for <*>
+E216,Switching to runlevel: <*>
+E217,<*> -TERM succeeded
+E218,terminating
+E219,Stopping <*>:
+E220,Squid Parent: child process <*> exited with status <*>
+E221,smartd received signal <*>: <*>
+E222,smartd is exiting (exit status <*>)
+E223,shutting down
+E224,no longer listening on <*>
+E225,exiting
+E226,Exiting
+E227,ntpd exiting on signal <*>
+E228,<*>+<*> records in
+E229,<*>+<*> records out
+E230,"Caught signal <*>, un-registering and exiting."
+E231,Kernel logging (proc) stopped.
+E232,Kernel log daemon terminating.
+E233,<*> shutdown failed
+E234,open(<*>): No such file or directory
+E235,password changed for <*>
+E236,<*> more authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+E237,wall: user <*> broadcasted <*> lines (<*> chars)
+E238,Client hung up - probable <*>
+E239,rsync: connection unexpectedly closed (<*> bytes read so far)
+E240,rsync error: error in rsync protocol data stream (code <*>) at <*>.c(<*>)
+E241,connect from <*>
+E242,[smux_accept] accepted fd <*> from <*>
+E243,Unable to get command line from client!
+E244,Connection from <*> on <*>
+E245,net.ipv4.conf.default.rp_filter = <*>
+E246,kernel.sysrq = <*>
+E247,hda: dma_timer_expiry: dma status == <*>
+E248,hda: status timeout: status=<*> <*>
+E249,Out of Memory: Killed process <*> (<*>).
+E250,"httpd: page allocation failure. order:<*>, mode:<*>"
+E251,[<*>] __alloc_pages+<*>
+E252,[<*>] <*>+0x<*>/0x<*>

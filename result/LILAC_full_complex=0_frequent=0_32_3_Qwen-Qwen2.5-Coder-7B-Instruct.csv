@@ -1,0 +1,11 @@
+,0,1
+Dataset,Hadoop,Average
+parse_time,87.71,87.71
+identified_templates,223.0,223.0
+ground_templates,236.0,236.0
+GA,0.618,0.618
+PA,0.521,0.521
+FGA,0.863,0.863
+PTA,0.695,0.695
+RTA,0.657,0.657
+FTA,0.675,0.675
