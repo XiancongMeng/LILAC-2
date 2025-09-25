@@ -1,0 +1,26 @@
+# 环境 & IDE
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# 数据/结果/临时
+full_dataset/
+result/
+sampling/
+temp/
+
+# 机密 & 大文件
+openai_key.txt
+*.env
+*.key
+*.pem
+*.pt
+*.bin
+*.pkl
+
+# Python杂项
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
